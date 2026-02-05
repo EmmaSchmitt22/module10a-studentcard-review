@@ -1,16 +1,14 @@
-# React + Vite
+# Module 10A – StudentCard Code Review
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Description
+This is a React code review assignment. I reviewed the StudentCard component and added comments to 
+explain the logic behind props, state, and interactivity.
 
-Currently, two official plugins are available:
+## What I Learned
+- How to use and identify props and state
+- How toggle functionality works with useState
+- How to better document and explain React components
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Screenshot
+<img width="908" height="684" alt="Screenshot 2026-02-04 at 8 59 56 PM" src="https://github.com/user-attachments/assets/69d7a721-fee6-4d99-b253-cb5c434438b3" />
+<img width="391" height="342" alt="Screenshot 2026-02-04 at 8 50 27 PM" src="https://github.com/user-attachments/assets/95b18033-5ca2-4b61-aae5-f0e1a42c3824" />
